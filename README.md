@@ -99,10 +99,9 @@ npx serve .
 | :---: | :---: |
 | ![Cardápio Desktop](./docs/desktop-menu.png) | ![Comprovante](./docs/desktop-checkout.png) |
 
-| Experiência Mobile | Cardápio HTML/CSS/JS |
+| Experiência Mobile | Experiência Tablet |
 | :---: | :---: |
-| ![Mobile](./docs/mobile-menu.png) | ![Vanilla JS](./docs/vanilla-menu.png) |
-
+| ![Mobile](./docs/mobile-menu.png) | ![Tablet](./docs/tablet-menu.png) |
 ---
 
 ## ⚠️ Limitações Conhecidas e Transparência (Uso de IA)
